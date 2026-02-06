@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sana tekshiruvi</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Tug‘ilgan kunni kiriting</h2>
+
+      <div class="input-group">
+        <label for="day">Tug‘ilgan kun:</label>
+        <select id="day"></select>
+      </div>
+
+      <div class="input-group">
+        <label for="month">Tug‘ilgan oy:</label>
+        <select id="month">
+          <option value="1">Yanvar</option>
+          <option value="2">Fevral</option>
+          <option value="3">Mart</option>
+          <option value="4">Aprel</option>
+          <option value="5">May</option>
+          <option value="6">Iyun</option>
+          <option value="7">Iyul</option>
+          <option value="8">Avgust</option>
+          <option value="9">Sentabr</option>
+          <option value="10">Oktabr</option>
+          <option value="11">Noyabr</option>
+          <option value="12">Dekabr</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label for="year">Tug‘ilgan yil:</label>
+        <input type="number" id="year" min="1900" max="2100" value="2010" />
+      </div>
+
+      <button id="checkBtn">Tanlash</button>
+
+      <div id="output"></div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
